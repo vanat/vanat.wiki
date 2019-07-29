@@ -17,3 +17,7 @@ Toda vez que houver necessidade de atualizar o autoloader do nosso sistema, pode
 
 ##### vanat –helper ou –h
 Ele também disponibiliza de um helper, listando os comandos disponíveis e sua forma de uso.
+
+#### vanat require
+No composer.json in current directory, do you want to use the one at /home/robertsanseries/Desenvolvimento? [Y,n]? 
+
