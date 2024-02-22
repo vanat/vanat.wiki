@@ -60,11 +60,6 @@ If the output is correctly installed, the output should be:
 
 
 
-## Installing Vanat on MacOS
-
-brew install libsoup-2.4
-brew install libarchive
-
 
 
 
