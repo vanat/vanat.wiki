@@ -58,9 +58,28 @@ If the output is correctly installed, the output should be:
 
 > vanat version 0.1.0
 
+## Installing Vanat on MacOS
 
+```
+brew install libsoup-2.4
+```
 
+```
+brew install libarchive
+```
 
+```
+brew install icu4c
+```
+
+```
+export LDFLAGS="-L/usr/local/opt/libarchive/lib -L/usr/local/opt/libsoup@2/lib -L/usr/local/opt/icu4c/lib"
+export CPPFLAGS="-I/usr/local/opt/libarchive/include -I/usr/local/opt/libsoup@2/include -I/usr/local/opt/icu4c/include"
+```
+
+```
+export PKG_CONFIG_PATH="/usr/local/opt/libarchive/lib/pkgconfig:/usr/local/opt/libsoup@2/lib/pkgconfig:/usr/local/opt/libarchive/lib/pkgconfig:/usr/local/opt/icu4c/lib/pkgconfig:$PKG_CONFIG_PATH"
+```
 
 
 
