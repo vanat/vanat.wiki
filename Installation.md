@@ -57,3 +57,14 @@ vanat -v
 If the output is correctly installed, the output should be:
 
 > vanat version 0.1.0
+
+
+
+## Installing Vanat on MacOS
+
+brew install libsoup-2.4
+
+
+
+
+
